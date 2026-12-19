@@ -33,4 +33,4 @@ The denominator is index admissions across three groups, not unique people. Thes
 
 [BMJ • US Medicare, 2008–16](https://pmc.ncbi.nlm.nih.gov/articles/PMC7190056/) • Snapshot prepared December 19, 2026.
 
-Portfolio project by Mohamed Timoney. Developed with AI assistance.
+Portfolio project by Mohamed Timoney.
