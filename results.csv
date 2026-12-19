@@ -1,0 +1,4 @@
+condition,admissions,returns,rate_pct,pooled_pct,gap_pp,observation_pct,ed_only_pct
+Heart failure,3772924,850236,22.54,19.61,2.93,1.7,6.4
+Acute myocardial infarction,1570113,274142,17.46,19.61,-2.15,2.6,6.8
+Pneumonia,3131162,537276,17.16,19.61,-2.45,1.4,6.3

@@ -1,0 +1,18 @@
+{
+  "topic": "Hospital readmissions",
+  "title": "30-day returns by diagnosis",
+  "question": "Which group had the highest share of readmissions?",
+  "finding": "Heart failure had a 22.54% readmission rate, 2.93 percentage points above the pooled rate of 19.61%.",
+  "limit": "The denominator is index admissions across three groups, not unique people. These unadjusted historical US Medicare rates cannot be used to rank hospitals or predict individual outcomes. Observation and ED-only percentages are published rounded figures.",
+  "source": "BMJ \u2022 US Medicare, 2008\u201316",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7190056/",
+  "label": "condition",
+  "metrics": [
+    "rate_pct",
+    "returns",
+    "admissions",
+    "observation_pct",
+    "ed_only_pct"
+  ],
+  "group": "condition"
+}
